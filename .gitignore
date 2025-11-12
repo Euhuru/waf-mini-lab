@@ -1,0 +1,97 @@
+# Docker and container-related files
+docker-compose.override.yml
+.env
+.env.*
+.dockerignore
+
+# Docker volumes and local data
+data/
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.xdv
+
+# LaTeX intermediate files
+*.dvi
+*.lof
+*.lot
+*.bcf
+*.run.xml
+
+# LaTeX backup files
+*.backup
+*.bak
+
+# Package specific files
+*.alg
+*.loa
+*.thm
+*.nav
+*.snm
+*.vrb
+*.soc
+*.cut
+*.end
+*.ent
+*.mw
+
+# Build directories
+/build/
+/out/
+/dist/
+
+# Binary files
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test files
+/test/
+/tests/
+*.test
